@@ -1581,3 +1581,8 @@ body[data-theme="light"] .featured-link small,
 body[data-theme="light"] .featured-link .link-arrow {
   color: #171717 !important;
 }
+body[data-theme="light"] #skills span {
+  background: #f1f3f5 !important;
+  color: #171717 !important;
+  border-color: #dfe3e8 !important;
+}
