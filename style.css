@@ -1414,6 +1414,61 @@ body:has(#loginSection:not([hidden]))::before {
 }
 
 /* Accessibility */
+/* Theme toggle button */
+#theme-toggle {
+  padding: 9px 14px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Light theme */
+body[data-theme="light"] {
+  background: #ffffff;
+  color: #171717;
+}
+
+/* Main sections and cards */
+body[data-theme="light"] .card,
+body[data-theme="light"] .project-card,
+body[data-theme="light"] .skill-card,
+body[data-theme="light"] .certificate-card,
+body[data-theme="light"] .experience-card,
+body[data-theme="light"] .education-card {
+  background: #f5f5f5;
+  color: #171717;
+  border-color: #e5e5e5;
+}
+
+/* Header and footer */
+body[data-theme="light"] header,
+body[data-theme="light"] footer {
+  background: #ffffff;
+  color: #171717;
+  border-color: #e5e5e5;
+}
+
+/* Text and links */
+body[data-theme="light"] h1,
+body[data-theme="light"] h2,
+body[data-theme="light"] h3,
+body[data-theme="light"] p,
+body[data-theme="light"] li,
+body[data-theme="light"] a {
+  color: inherit;
+}
+
+/* Inputs */
+body[data-theme="light"] input,
+body[data-theme="light"] textarea,
+body[data-theme="light"] select {
+  background: #ffffff;
+  color: #171717;
+  border-color: #d4d4d4;
+}
 
 @media (prefers-reduced-motion: reduce) {
     #loginSection.login-card {
