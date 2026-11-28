@@ -1524,3 +1524,31 @@ body[data-theme="light"] section [class*="card"] *,
 body[data-theme="light"] section [class*="item"] * {
   color: #171717 !important;
 }
+/* Light mode: skill badges */
+body[data-theme="light"] .skill-tag,
+body[data-theme="light"] .skill-badge,
+body[data-theme="light"] .skill-item {
+  background: #f1f3f5 !important;
+  color: #171717 !important;
+  border: 1px solid #dfe3e8 !important;
+}
+
+/* Light mode: social/connect cards */
+body[data-theme="light"] .connect-card,
+body[data-theme="light"] .social-card,
+body[data-theme="light"] .social-link-card {
+  background: #f1f3f5 !important;
+  color: #171717 !important;
+  border: 1px solid #dfe3e8 !important;
+}
+
+/* Keep text inside those cards readable */
+body[data-theme="light"] .skill-tag *,
+body[data-theme="light"] .skill-badge *,
+body[data-theme="light"] .skill-item *,
+body[data-theme="light"] .connect-card *,
+body[data-theme="light"] .social-card *,
+body[data-theme="light"] .social-link-card * {
+  color: #171717 !important;
+}
+
