@@ -1569,3 +1569,15 @@ body[data-theme="light"] .social-link-card * {
     flex-shrink: 0;
   }
 }
+body[data-theme="light"] .featured-link {
+  background: #f1f3f5 !important;
+  color: #171717 !important;
+  border: 1px solid #dfe3e8 !important;
+  box-shadow: none !important;
+}
+
+body[data-theme="light"] .featured-link strong,
+body[data-theme="light"] .featured-link small,
+body[data-theme="light"] .featured-link .link-arrow {
+  color: #171717 !important;
+}
