@@ -56,3 +56,31 @@ document.addEventListener("DOMContentLoaded", function () {
         };
     }
 });
+(() => {
+  const toggle = document.getElementById("theme-toggle");
+
+  if (!toggle) return;
+
+  const savedTheme = localStorage.getItem("portfolio-theme");
+  const initialTheme = savedTheme || "light";
+
+  function setTheme(theme) {
+    document.body.dataset.theme = theme;
+
+    const isDark = theme === "dark";
+    toggle.textContent = isDark ? "Light mode" : "Dark mode";
+    toggle.setAttribute(
+      "aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+
+    localStorage.setItem("portfolio-theme", theme);
+  }
+
+  setTheme(initialTheme);
+
+  toggle.addEventListener("click", () => {
+    const currentTheme = document.body.dataset.theme;
+    setTheme(currentTheme === "light" ? "dark" : "light");
+  });
+})();
