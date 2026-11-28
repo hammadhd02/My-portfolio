@@ -1496,3 +1496,18 @@ body[data-theme="light"] .experience-card *,
 body[data-theme="light"] .education-card * {
   color: #171717;
 }
+/* Fix dynamically generated portfolio cards in Light Mode */
+body[data-theme="light"] #publicEducation > *,
+body[data-theme="light"] #publicCertificates > *,
+body[data-theme="light"] #publicAchievements > * {
+  background: #f5f5f5 !important;
+  color: #171717 !important;
+  border-color: #e5e5e5 !important;
+}
+
+/* Make text inside those cards readable */
+body[data-theme="light"] #publicEducation > * *,
+body[data-theme="light"] #publicCertificates > * *,
+body[data-theme="light"] #publicAchievements > * * {
+  color: #171717 !important;
+}
