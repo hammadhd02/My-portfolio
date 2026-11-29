@@ -1693,3 +1693,128 @@ body[data-theme="light"] #skills span {
         font-size: 10px;
     }
 }
+/* =====================================
+   STICKY HEADER
+===================================== */
+
+header {
+    position: sticky !important;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    min-height: 65px;
+    background: #ffffff;
+    color: #171717;
+    border-bottom: 1px solid #dddddd;
+    backdrop-filter: blur(15px);
+}
+
+html {
+    scroll-padding-top: 80px;
+}
+
+header nav a {
+    color: inherit;
+}
+
+/* Mobile header must also remain sticky */
+@media (max-width: 900px) {
+    header {
+        position: sticky !important;
+        top: 0;
+    }
+
+    header nav {
+        background: #ffffff;
+        color: #171717;
+    }
+}
+
+
+/* =====================================
+   DEFAULT LIGHT MODE
+===================================== */
+
+body[data-theme="light"] {
+    background: #ffffff !important;
+    color: #171717 !important;
+}
+
+body[data-theme="light"] header,
+body[data-theme="light"] footer {
+    background: #ffffff !important;
+    color: #171717 !important;
+}
+
+body[data-theme="light"] .hero {
+    background: #ffffff !important;
+}
+
+body[data-theme="light"] section {
+    border-color: #e5e5e5;
+}
+
+body[data-theme="light"] section h2,
+body[data-theme="light"] .connection-heading {
+    color: #008b95;
+}
+
+body[data-theme="light"] .featured-link,
+body[data-theme="light"] .social-icon,
+body[data-theme="light"] .portfolio-card,
+body[data-theme="light"] .public-project-card,
+body[data-theme="light"] .project-item {
+    background: #f4f6f8 !important;
+    color: #171717 !important;
+    border-color: #e0e4e8 !important;
+}
+
+body[data-theme="light"] .featured-link strong,
+body[data-theme="light"] .featured-link small,
+body[data-theme="light"] .social-description,
+body[data-theme="light"] section p {
+    color: #444444;
+}
+
+body[data-theme="light"] #skills span {
+    background: #f4f6f8 !important;
+    color: #171717 !important;
+    border-color: #d9e0e5 !important;
+}
+
+body[data-theme="light"] .hero-text > p {
+    color: #444444;
+}
+
+
+/* =====================================
+   THEME BUTTON
+===================================== */
+
+#theme-toggle {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid currentColor;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#theme-toggle .theme-icon {
+    font-size: 24px;
+    line-height: 1;
+}
+
+
+/* =====================================
+   ADMIN BUTTON
+===================================== */
+
+#panelButton {
+    cursor: pointer;
+}
