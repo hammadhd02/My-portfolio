@@ -68,7 +68,93 @@ document.addEventListener("DOMContentLoaded", function () {
     document.body.dataset.theme = theme;
 
     const isDark = theme === "dark";
-    toggle.textContent = isDark ? "Light mode" : "Dark mode";
+    document.addEventListener("DOMContentLoaded", () => {
+
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.querySelector("header nav");
+
+    if (menuToggle && navigation) {
+        menuToggle.addEventListener("click", () => {
+            navigation.classList.toggle("active");
+        });
+
+        navigation.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                navigation.classList.remove("active");
+            });
+        });
+    }
+
+    // Private Panel
+    const panelButton = document.getElementById("panelButton");
+
+    if (panelButton) {
+        panelButton.addEventListener("click", () => {
+            window.location.href = "admin.html";
+        });
+    }
+
+    // Dark / Light Mode
+    const themeToggle = document.getElementById("theme-toggle");
+
+    if (themeToggle) {
+        const icon = themeToggle.querySelector(".theme-icon");
+
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        const initialTheme = savedTheme || "dark";
+
+        function applyTheme(theme) {
+            document.body.dataset.theme = theme;
+
+            if (icon) {
+                icon.textContent = theme === "dark" ? "☾" : "☀";
+            }
+
+            themeToggle.setAttribute(
+                "aria-label",
+                theme === "dark"
+                    ? "Switch to light mode"
+                    : "Switch to dark mode"
+            );
+
+            localStorage.setItem("portfolio-theme", theme);
+        }
+
+        applyTheme(initialTheme);
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme = document.body.dataset.theme;
+
+            applyTheme(
+                currentTheme === "dark" ? "light" : "dark"
+            );
+        });
+    }
+
+    // Avatar movement
+    const avatar = document.querySelector(".profile-avatar");
+    const avatarArea = document.querySelector(".hero-visual");
+
+    if (avatar && avatarArea &&
+        window.matchMedia("(pointer: fine)").matches) {
+
+        avatarArea.addEventListener("mousemove", event => {
+            const rect = avatarArea.getBoundingClientRect();
+
+            const x = (event.clientX - rect.left) / rect.width - 0.5;
+            const y = (event.clientY - rect.top) / rect.height - 0.5;
+
+            avatar.style.transform =
+                `rotateY(${x * 10}deg) rotateX(${-y * 8}deg)`;
+        });
+
+        avatarArea.addEventListener("mouseleave", () => {
+            avatar.style.transform = "";
+        });
+    }
+
+});
     toggle.setAttribute(
       "aria-label",
       isDark ? "Switch to light mode" : "Switch to dark mode"
