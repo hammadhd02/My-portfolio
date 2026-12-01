@@ -1857,3 +1857,15 @@ body {
 section[id] {
     scroll-margin-top: 85px;
 }
+/* Official social media logo colours */
+#socialLinks .social-icon img {
+    filter: none !important;
+    object-fit: contain;
+}
+
+/* Preserve colours in both themes */
+body[data-theme="light"] #socialLinks .social-icon img,
+body[data-theme="dark"] #socialLinks .social-icon img {
+    filter: none !important;
+}
+
