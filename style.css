@@ -1868,4 +1868,18 @@ body[data-theme="light"] #socialLinks .social-icon img,
 body[data-theme="dark"] #socialLinks .social-icon img {
     filter: none !important;
 }
+/* GitHub and X — Light Mode */
+body[data-theme="light"] #socialLinks img[alt="GitHub"],
+body[data-theme="light"] #socialLinks img[alt="X"],
+body[data-theme="light"] #socialLinks img[alt="Twitter"],
+body[data-theme="light"] .featured-link img[alt="GitHub"] {
+    filter: none !important;
+}
 
+/* GitHub and X — Dark Mode */
+body[data-theme="dark"] #socialLinks img[alt="GitHub"],
+body[data-theme="dark"] #socialLinks img[alt="X"],
+body[data-theme="dark"] #socialLinks img[alt="Twitter"],
+body[data-theme="dark"] .featured-link img[alt="GitHub"] {
+    filter: brightness(0) invert(1) !important;
+}
