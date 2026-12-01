@@ -82,12 +82,12 @@ if (item.category === "social") {
         document.getElementById("socialLinks");
 
     const socialIcons = {
-        instagram: "https://cdn.simpleicons.org/instagram",
-        twitter: "https://cdn.simpleicons.org/x",
-        x: "https://cdn.simpleicons.org/x",
-        whatsapp: "https://cdn.simpleicons.org/whatsapp",
+        instagram: "https://cdn.simpleicons.org/instagram/E4405F",
+        twitter: "https://cdn.simpleicons.org/x/000000",
+        x: "https://cdn.simpleicons.org/x/000000",
+        whatsapp: "https://cdn.simpleicons.org/whatsapp/25D366",
         linkedin: "https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/linkedin.svg",
-        github: "https://cdn.simpleicons.org/github"
+        github: "https://cdn.simpleicons.org/github/181717"
     };
 
     const platform = item.title.toLowerCase().trim();
